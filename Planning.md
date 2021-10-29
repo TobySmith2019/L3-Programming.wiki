@@ -20,3 +20,6 @@ Game Parts:
 > Enemy Spawning
 > > Probably spawning at set positions in the map and being unmoving obstacles, like they fire bullets or try and hit you with a sword
 > > *Changed to patrolling enemies`
+
+> **Game Plan Changes**
+> > Originally game was going to have multiple levels, this was removed, originally game was going to have a username prompt however this was reworked to being an input box on the canvas. Map was made bigger than originally planned, enemies did not rely on array map as originally thought, this allowed for them to have smoother movement. Section of array map left empty for space to put text in the corner of the screen. Menu screen reworked to accomodate username box and colour schemes majorly changed from the black and white squares to the imported images and game logo.
