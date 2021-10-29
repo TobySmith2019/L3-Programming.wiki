@@ -1,0 +1,14 @@
+**Relevant Implications:**
+
+Usability: Usability is how fit something is to be used, in the context of the program this refers to how easy it is for the user to operate the program, it should be clear that a button is a button and where a player can insert text as well as what controls should be used to play the game. I addressed this implication by putting instructions on the menu screen and trying to make the difficulty and username buttons look like pressable buttons. Additionally, the score, lives display and power timer in the corner also assist in usability of the program. 
+
+Aesthetics: Aesthetics refers to how visually appealing a program is. I addressed this by changing the coloured blocks to images, something which I consider made it look nicer and I also designed a nice menu screen with buttons instead of prompts as I believed this enhances the aesthetic appeal. The colour scheme I chose also enhances aesthetic appeal I believe, as well as the logo and maze as a whole.
+
+Functionality: Functionality in terms of a program refers to how well it works, for it to be functional it should run seamlessly without bugs and not have dead ends, aka the user should not be allowed to navigate the program somewhere where it will break. My program addressed this implication by removing all bugs from the game and ensuring it was functional from all screens. For example the end of game win/lose screens are not dead ends requiring the user to refresh, they have "Back To Menu" buttons. 
+
+**Final Evaluation:**
+The use of GitHub throughout the development of this program was very useful in many ways. Primarily, it allowed me to keep track of where I was up to through the use of the tickets section, where I could lay out all that I had to do. But also the issues section was very useful as well, so I could keep track of where I was up to and any ideas I had for fixing issues while I maybe worked on other things having come to a dead end with the issue. The use of branches was also useful so that I could test certain elements of the program and deem whether it worked effectively before merging branches, this meant I could go back to the original version of the game quite easily as I had a copy of the original file saved.
+
+The use of GitHub wiki was also useful for the purpose of keeping on track and knowing where the game was going, edits could be made to here as the game plan changed and it was easy to see what to do next in order to reach the final goal. Through the project broken down into parts in the Wiki it showed small, doable chunks of the program which I could do one at a time instead of doing the whole thing at once, this was hugely useful and made it all much easier.
+
+The excel log was also useful for documenting expected and actual outcomes and working out what had and hadn't been tested, this helped in looking for bugs to fix as I knew what had already been tested.
