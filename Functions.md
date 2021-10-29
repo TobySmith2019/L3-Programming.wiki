@@ -1,6 +1,7 @@
 Array Map 50x25
 
 **game.html page functions**
+
 window.onload = function ()
 > function to put event listeners in for detecting key and mouse presses
 
