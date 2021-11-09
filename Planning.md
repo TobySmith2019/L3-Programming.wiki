@@ -23,3 +23,5 @@ Game Parts:
 
 > **Game Plan Changes**
 > > Originally game was going to have multiple levels, this was removed, originally game was going to have a username prompt however this was reworked to being an input box on the canvas. Map was made bigger than originally planned, enemies did not rely on array map as originally thought, this allowed for them to have smoother movement. Section of array map left empty for space to put text in the corner of the screen. Menu screen reworked to accomodate username box and colour schemes majorly changed from the black and white squares to the imported images and game logo.
+
+* A lot of this plan was changed from the original, which can be seen in the page revisions, changes were concerned with what I was more excited about doing and also ease of making. Some features I deemed were unnecessary or did not fit the game while there were other features I decided to add.
